@@ -1,0 +1,17 @@
+# Rust
+brain/target/
+
+# Node
+web/node_modules/
+web/build/
+learn/node_modules/
+learn/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
